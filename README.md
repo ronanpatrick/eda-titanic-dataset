@@ -1,8 +1,8 @@
 # Titanic: Exploratory Data Analysis & Feature Engineering
 
-> **Project Objective:** To perform an in-depth Exploratory Data Analysis (EDA) on the classic Titanic dataset, utilizing feature engineering and statistical visualizations to uncover the demographic factors that most significantly impacted passenger survival rates.
+> **Objective:** To perform an in-depth Exploratory Data Analysis (EDA) on the classic Titanic dataset, utilizing feature engineering and statistical visualizations to uncover the demographic factors that most significantly impacted passenger survival rates.
 
-## Project Overview
+## Overview
 This repository contains a comprehensive data analysis project that goes beyond basic plotting. It demonstrates practical feature engineering—such as parsing raw text strings to extract passenger titles (e.g., parsing "Countess" or "Col" into rare categories) and aggregating siblings/parents to calculate total family size. The analysis uses these engineered features to visualize actionable insights regarding the "Women and Children First" protocol and class-based survival advantages.
 
 **A full summary of the analytical findings is available in the included PDF Analysis Report.**
